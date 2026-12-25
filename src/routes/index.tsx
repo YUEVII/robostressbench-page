@@ -21,13 +21,13 @@ import fig8 from "@/assets/figures/fig8-task-sensitivity.png";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "RoboStressBench — Benchmarking VLM Robustness to Physical Visual Stress" },
+      { title: "RoboStressBench | ICLR 2027" },
       {
         name: "description",
         content:
           "RoboStressBench is a benchmark for evaluating Vision-Language Models on Material, Viewpoint, Lighting, and Geometry stress in embodied scenes.",
       },
-      { property: "og:title", content: "RoboStressBench" },
+      { property: "og:title", content: "RoboStressBench | ICLR 2027" },
       {
         property: "og:description",
         content: "Benchmarking VLM Robustness to Physical Visual Stress in Embodied Scenes.",
@@ -38,6 +38,15 @@ export const Route = createFileRoute("/")({
 });
 
 const NEWS: { date: string; emoji: string; content: ReactNode }[] = [
+  {
+    date: "2026/12/18",
+    emoji: "🎉",
+    content: (
+      <>
+        RoboStressBench was accepted to <strong className="text-primary">ICLR 2027</strong>!
+      </>
+    ),
+  },
   {
     date: "2026/05/31",
     emoji: "📄",
@@ -116,8 +125,12 @@ function Index() {
         <div className="relative mx-auto w-full max-w-5xl px-6 pt-24 pb-32 text-center">
 
           {/* Title + subtitle plate */}
-          <div className="inline-block rounded-3xl px-8 md:px-14 py-8 md:py-10 max-w-4xl mx-auto border border-white/50 bg-white/65 backdrop-blur-xl shadow-[0_20px_60px_-20px_rgba(20,30,60,0.45)]">
-            <h1 className="text-5xl md:text-7xl font-bold tracking-tighter leading-[0.95]">
+          <div className="inline-block rounded-3xl px-4 sm:px-8 md:px-14 py-8 max-w-4xl mx-auto border border-white/50 bg-white/65 backdrop-blur-xl shadow-[0_20px_60px_-20px_rgba(20,30,60,0.45)]">
+            <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-white/80 px-4 py-1.5 text-sm font-semibold text-primary">
+              <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
+              Accepted to ICLR 2027
+            </p>
+            <h1 className="text-[clamp(1.5rem,8.5vw,3rem)] md:text-7xl font-bold tracking-tighter leading-[0.95]">
               <span className="text-gradient">RoboStressBench</span>
             </h1>
             <p className="mt-5 text-base md:text-xl max-w-3xl mx-auto leading-relaxed font-semibold text-[oklch(0.25_0.08_265)]">
